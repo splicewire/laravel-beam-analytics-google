@@ -7,6 +7,7 @@ use Rushing\Popcorn\Contracts\ChainsTraitMethods as ChainsTraitMethodsContract;
 use Rushing\Popcorn\Registries\ScopesRegistrant;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
+use Splicewire\Beam\AnalyticsGoogle\Concerns\WiresConfigSection;
 use Splicewire\Beam\AnalyticsGoogle\Concerns\WiresDoctorAudit;
 use Splicewire\Beam\AnalyticsGoogle\Concerns\WiresInstallStep;
 use Splicewire\Beam\AnalyticsGoogle\Concerns\WiresTrafficSource;
@@ -27,6 +28,7 @@ class BeamAnalyticsGoogleServiceProvider extends PackageServiceProvider implemen
 {
     use ChainsTraitMethods;
     use ScopesRegistrant;
+    use WiresConfigSection;
     use WiresDoctorAudit;
     use WiresInstallStep;
     use WiresTrafficSource;
