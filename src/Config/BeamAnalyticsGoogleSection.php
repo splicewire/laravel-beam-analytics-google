@@ -15,7 +15,7 @@ use Splicewire\Beam\Config\ConfigSection;
  * reads these. Every key is deploy-only and host-ceilinged (a bare #[ConfigKey] is `ceiling: Host, effect:
  * Deploy`), so nothing below the host overrides them until a key is opted in.
  */
-#[ConfigRoot(root: 'beam.analytics-google', title: 'Beam analytics (Google)')]
+#[ConfigRoot(root: 'beam.analytics-google', title: 'Beam analytics (Google)', description: 'Which Google Analytics 4 property this site reads its traffic from, and the service account it signs in with.')]
 class BeamAnalyticsGoogleSection extends ConfigSection
 {
     public function __construct(
