@@ -27,6 +27,5 @@ class BeamAnalyticsGoogleSection extends ConfigSection
         public string $data_url,
         #[Title('Google token endpoint base URL'), Description('Base URL of the Google OAuth2 token endpoint, used to exchange the service account key for an access token. Defaults to the production endpoint; override only to point a non-production install at a local stub. Never needed in production.'), ConfigKey(env: 'BEAM_ANALYTICS_GOOGLE_TOKEN_URL')]
         public string $token_url,
-    ) {
-    }
+    ) {}
 }
